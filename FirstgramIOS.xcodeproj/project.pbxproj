@@ -1,0 +1,706 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+        F93000000000000000000001 = {isa = PBXBuildFile; fileRef = F93000000000000000000002; };
+        F93000000000000000000003 = {isa = PBXBuildFile; productRef = F93000000000000000000004; };
+        F91000000000000000000003 /* ForegroundTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = F92000000000000000000003 /* ForegroundTimeline.swift */; };
+		FA1000000000000000000001 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA2000000000000000000001 /* AppTheme.swift */; };
+		C71000000000000000000002 /* HumanRollProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = C72000000000000000000002 /* HumanRollProjection.swift */; };
+		C71000000000000000000001 /* ReferenceHorizonEstimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C72000000000000000000001 /* ReferenceHorizonEstimator.swift */; };
+		F91000000000000000000002 /* BehaviorAnalyticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F92000000000000000000002 /* BehaviorAnalyticsTests.swift */; };
+		F91000000000000000000001 /* BehaviorAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F92000000000000000000001 /* BehaviorAnalytics.swift */; };
+		A10000000000000000000001 /* FirstgramApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* FirstgramApp.swift */; };
+		A10000000000000000000002 /* Pose.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* Pose.swift */; };
+		A10000000000000000000003 /* HumanDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* HumanDetector.swift */; };
+		A10000000000000000000004 /* PoseAlignment.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* PoseAlignment.swift */; };
+		A10000000000000000000005 /* RotationCrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* RotationCrop.swift */; };
+		A10000000000000000000006 /* CameraRenderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* CameraRenderView.swift */; };
+		A10000000000000000000007 /* CameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* CameraViewController.swift */; };
+		A10000000000000000000008 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* Assets.xcassets */; };
+		A1000000000000000000000A /* RotationMathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* RotationMathTests.swift */; };
+		A1000000000000000000000C /* ReferenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* ReferenceStore.swift */; };
+		A1000000000000000000000D /* ReferencePickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* ReferencePickerViewController.swift */; };
+		A10000000000000000000014 /* ReferenceShapeGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* ReferenceShapeGuide.swift */; };
+		A10000000000000000000016 /* PhotoFraming.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* PhotoFraming.swift */; };
+		A10000000000000000000017 /* InstagramEmbedReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* InstagramEmbedReference.swift */; };
+		AA0000000000000000000001 /* pose-template-01.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000001 /* pose-template-01.jpg */; };
+		AA0000000000000000000002 /* pose-template-02.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000002 /* pose-template-02.jpg */; };
+		AA0000000000000000000003 /* pose-template-03.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000003 /* pose-template-03.jpg */; };
+		AA0000000000000000000004 /* pose-template-04.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000004 /* pose-template-04.jpg */; };
+		AA0000000000000000000005 /* pose-template-05.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000005 /* pose-template-05.jpg */; };
+		AA0000000000000000000006 /* pose-template-06.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000006 /* pose-template-06.jpg */; };
+		AA0000000000000000000007 /* table-template-01.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000007 /* table-template-01.jpg */; };
+		AA0000000000000000000008 /* table-template-02.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000008 /* table-template-02.jpg */; };
+		AA0000000000000000000009 /* table-template-03.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000009 /* table-template-03.jpg */; };
+		AA000000000000000000000A /* table-template-04.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000A /* table-template-04.jpg */; };
+		AA000000000000000000000B /* table-template-05.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000B /* table-template-05.jpg */; };
+		AA000000000000000000000C /* table-template-06.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000C /* table-template-06.jpg */; };
+		C10000000000000000000001 /* SocialModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* SocialModels.swift */; };
+		C10000000000000000000002 /* SocialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* SocialStore.swift */; };
+		C10000000000000000000003 /* SocialViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* SocialViews.swift */; };
+		C10000000000000000000004 /* SupabaseSocialRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000004 /* SupabaseSocialRepository.swift */; };
+		C10000000000000000000005 /* AppAttestCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* AppAttestCoordinator.swift */; };
+		CE0000000000000000000001 /* CommerceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000001 /* CommerceModels.swift */; };
+		CE0000000000000000000002 /* FCoinStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000002 /* FCoinStore.swift */; };
+		CE0000000000000000000003 /* StoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000003 /* StoreView.swift */; };
+		CE0000000000000000000004 /* KitComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000004 /* KitComposerView.swift */; };
+		CE0000000000000000000006 /* CreatorEarningsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000006 /* CreatorEarningsView.swift */; };
+		CE0000000000000000000007 /* KitReferenceSwitcherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000007 /* KitReferenceSwitcherView.swift */; };
+		D10000000000000000000001 /* RevenueCatSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000001 /* RevenueCatSession.swift */; };
+		D10000000000000000000004 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = D40000000000000000000001 /* RevenueCat */; };
+		D10000000000000000000005 /* RevenueCatSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000005 /* RevenueCatSessionTests.swift */; };
+		DA0000000000000000000001 /* AppAttestRecoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000000000000000000002 /* AppAttestRecoveryTests.swift */; };
+		D10000000000000000000006 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000006 /* Localizable.xcstrings */; };
+		D10000000000000000000007 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D2000000000000000000000A /* InfoPlist.strings */; };
+		E10000000000000000000001 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = E40000000000000000000001 /* Supabase */; };
+		F10000000000000000000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000001 /* PrivacyInfo.xcprivacy */; };
+		F10000000000000000000002 /* TourismAttractions.json in Resources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000002 /* TourismAttractions.json */; };
+		F30000000000000000000001 /* CameraTutorial.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000001 /* CameraTutorial.swift */; };
+		F30000000000000000000002 /* tutorial-reference-picker.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000002 /* tutorial-reference-picker.jpg */; };
+		F30000000000000000000003 /* CameraTutorialTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000003 /* CameraTutorialTests.swift */; };
+		F30000000000000000000004 /* tutorial-align-frame.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000004 /* tutorial-align-frame.jpg */; };
+		F30000000000000000000005 /* tutorial-adjust-angle.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000005 /* tutorial-adjust-angle.jpg */; };
+		F30000000000000000000006 /* tutorial-step1-blank.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000006 /* tutorial-step1-blank.jpg */; };
+		F30000000000000000000007 /* tutorial-step1-reference.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000007 /* tutorial-step1-reference.jpg */; };
+		F30000000000000000000008 /* tutorial-align-frame-interactive.png in Resources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000008 /* tutorial-align-frame-interactive.png */; };
+		F30000000000000000000009 /* tutorial-adjust-angle-down.png in Resources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000009 /* tutorial-adjust-angle-down.png */; };
+		F3000000000000000000000A /* tutorial-step5-comparison.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F4000000000000000000000A /* tutorial-step5-comparison.jpg */; };
+		FE0100000000000000000001 /* OfficialTemplateModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0200000000000000000001 /* OfficialTemplateModels.swift */; };
+		FE0100000000000000000002 /* OfficialTemplateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0200000000000000000002 /* OfficialTemplateStore.swift */; };
+		FE0100000000000000000003 /* OfficialTemplateInstallation.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0200000000000000000003 /* OfficialTemplateInstallation.swift */; };
+		FE0100000000000000000004 /* OfficialTemplateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0200000000000000000004 /* OfficialTemplateTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A90000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A70000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A60000000000000000000001;
+			remoteInfo = Firstgram;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+        F93000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostHogBehaviorTransport.swift; sourceTree = "<group>"; };
+        F92000000000000000000003 /* ForegroundTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForegroundTimeline.swift; sourceTree = "<group>"; };
+		FA2000000000000000000001 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		C72000000000000000000002 /* HumanRollProjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumanRollProjection.swift; sourceTree = "<group>"; };
+		C72000000000000000000001 /* ReferenceHorizonEstimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceHorizonEstimator.swift; sourceTree = "<group>"; };
+		F92000000000000000000002 /* BehaviorAnalyticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BehaviorAnalyticsTests.swift; sourceTree = "<group>"; };
+		F92000000000000000000001 /* BehaviorAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BehaviorAnalytics.swift; sourceTree = "<group>"; };
+		A20000000000000000000001 /* FirstgramApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstgramApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* Pose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pose.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* HumanDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumanDetector.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* PoseAlignment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseAlignment.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* RotationCrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotationCrop.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* CameraRenderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRenderView.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* CameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewController.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000000000000000000000A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2000000000000000000000B /* RotationMathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotationMathTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* Firstgram.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Firstgram.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000D /* FirstgramIOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FirstgramIOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000F /* ReferenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* ReferencePickerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferencePickerViewController.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* ReferenceShapeGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceShapeGuide.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* PhotoFraming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoFraming.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* InstagramEmbedReference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstagramEmbedReference.swift; sourceTree = "<group>"; };
+		AB0000000000000000000001 /* pose-template-01.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "pose-template-01.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000002 /* pose-template-02.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "pose-template-02.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000003 /* pose-template-03.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "pose-template-03.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000004 /* pose-template-04.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "pose-template-04.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000005 /* pose-template-05.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "pose-template-05.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000006 /* pose-template-06.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "pose-template-06.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000007 /* table-template-01.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "table-template-01.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000008 /* table-template-02.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "table-template-02.jpg"; sourceTree = "<group>"; };
+		AB0000000000000000000009 /* table-template-03.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "table-template-03.jpg"; sourceTree = "<group>"; };
+		AB000000000000000000000A /* table-template-04.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "table-template-04.jpg"; sourceTree = "<group>"; };
+		AB000000000000000000000B /* table-template-05.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "table-template-05.jpg"; sourceTree = "<group>"; };
+		AB000000000000000000000C /* table-template-06.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "table-template-06.jpg"; sourceTree = "<group>"; };
+		B20000000000000000000001 /* SocialModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialModels.swift; sourceTree = "<group>"; };
+		B20000000000000000000002 /* SocialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialStore.swift; sourceTree = "<group>"; };
+		B20000000000000000000003 /* SocialViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialViews.swift; sourceTree = "<group>"; };
+		B20000000000000000000004 /* SupabaseSocialRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseSocialRepository.swift; sourceTree = "<group>"; };
+		B20000000000000000000005 /* Firstgram.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Firstgram.entitlements; sourceTree = "<group>"; };
+		B20000000000000000000006 /* AppAttestCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAttestCoordinator.swift; sourceTree = "<group>"; };
+		CF0000000000000000000001 /* CommerceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommerceModels.swift; sourceTree = "<group>"; };
+		CF0000000000000000000002 /* FCoinStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FCoinStore.swift; sourceTree = "<group>"; };
+		CF0000000000000000000003 /* StoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000004 /* KitComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KitComposerView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000006 /* CreatorEarningsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatorEarningsView.swift; sourceTree = "<group>"; };
+		CF0000000000000000000007 /* KitReferenceSwitcherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KitReferenceSwitcherView.swift; sourceTree = "<group>"; };
+		D20000000000000000000001 /* RevenueCatSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevenueCatSession.swift; sourceTree = "<group>"; };
+		D20000000000000000000004 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		D20000000000000000000005 /* RevenueCatSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevenueCatSessionTests.swift; sourceTree = "<group>"; };
+		DA0000000000000000000002 /* AppAttestRecoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAttestRecoveryTests.swift; sourceTree = "<group>"; };
+		D20000000000000000000006 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		D20000000000000000000008 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		D20000000000000000000009 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		F20000000000000000000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F20000000000000000000002 /* TourismAttractions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = TourismAttractions.json; sourceTree = "<group>"; };
+		F40000000000000000000001 /* CameraTutorial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTutorial.swift; sourceTree = "<group>"; };
+		F40000000000000000000002 /* tutorial-reference-picker.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tutorial-reference-picker.jpg"; sourceTree = "<group>"; };
+		F40000000000000000000003 /* CameraTutorialTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTutorialTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000004 /* tutorial-align-frame.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tutorial-align-frame.jpg"; sourceTree = "<group>"; };
+		F40000000000000000000005 /* tutorial-adjust-angle.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tutorial-adjust-angle.jpg"; sourceTree = "<group>"; };
+		F40000000000000000000006 /* tutorial-step1-blank.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tutorial-step1-blank.jpg"; sourceTree = "<group>"; };
+		F40000000000000000000007 /* tutorial-step1-reference.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tutorial-step1-reference.jpg"; sourceTree = "<group>"; };
+		F40000000000000000000008 /* tutorial-align-frame-interactive.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "tutorial-align-frame-interactive.png"; sourceTree = "<group>"; };
+		F40000000000000000000009 /* tutorial-adjust-angle-down.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "tutorial-adjust-angle-down.png"; sourceTree = "<group>"; };
+		F4000000000000000000000A /* tutorial-step5-comparison.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tutorial-step5-comparison.jpg"; sourceTree = "<group>"; };
+		FE0200000000000000000001 /* OfficialTemplateModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfficialTemplateModels.swift; sourceTree = "<group>"; };
+		FE0200000000000000000002 /* OfficialTemplateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfficialTemplateStore.swift; sourceTree = "<group>"; };
+		FE0200000000000000000003 /* OfficialTemplateInstallation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfficialTemplateInstallation.swift; sourceTree = "<group>"; };
+		FE0200000000000000000004 /* OfficialTemplateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfficialTemplateTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D10000000000000000000004 /* RevenueCat in Frameworks */,
+                F93000000000000000000003,
+				E10000000000000000000001 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* FirstgramIOS */,
+				A40000000000000000000003 /* FirstgramIOSTests */,
+				A40000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* FirstgramIOS */ = {
+			isa = PBXGroup;
+			children = (
+				FE0200000000000000000001 /* OfficialTemplateModels.swift */,
+				FE0200000000000000000002 /* OfficialTemplateStore.swift */,
+				FE0200000000000000000003 /* OfficialTemplateInstallation.swift */,
+				A20000000000000000000001 /* FirstgramApp.swift */,
+				F40000000000000000000001 /* CameraTutorial.swift */,
+				FA2000000000000000000001 /* AppTheme.swift */,
+				A2000000000000000000000F /* ReferenceStore.swift */,
+				A20000000000000000000010 /* ReferencePickerViewController.swift */,
+				A20000000000000000000002 /* Pose.swift */,
+				A20000000000000000000003 /* HumanDetector.swift */,
+				A20000000000000000000017 /* ReferenceShapeGuide.swift */,
+				A20000000000000000000019 /* PhotoFraming.swift */,
+				A2000000000000000000001A /* InstagramEmbedReference.swift */,
+				B20000000000000000000001 /* SocialModels.swift */,
+				F92000000000000000000001 /* BehaviorAnalytics.swift */,
+                F93000000000000000000002,
+                F92000000000000000000003 /* ForegroundTimeline.swift */,
+				B20000000000000000000002 /* SocialStore.swift */,
+				B20000000000000000000003 /* SocialViews.swift */,
+				B20000000000000000000004 /* SupabaseSocialRepository.swift */,
+				B20000000000000000000006 /* AppAttestCoordinator.swift */,
+				CF0000000000000000000001 /* CommerceModels.swift */,
+				CF0000000000000000000002 /* FCoinStore.swift */,
+				CF0000000000000000000003 /* StoreView.swift */,
+				CF0000000000000000000004 /* KitComposerView.swift */,
+				CF0000000000000000000006 /* CreatorEarningsView.swift */,
+				CF0000000000000000000007 /* KitReferenceSwitcherView.swift */,
+				D20000000000000000000001 /* RevenueCatSession.swift */,
+				D20000000000000000000004 /* Config.xcconfig */,
+				D20000000000000000000006 /* Localizable.xcstrings */,
+				D2000000000000000000000A /* InfoPlist.strings */,
+				F20000000000000000000001 /* PrivacyInfo.xcprivacy */,
+				F20000000000000000000002 /* TourismAttractions.json */,
+				A20000000000000000000004 /* PoseAlignment.swift */,
+				C72000000000000000000001 /* ReferenceHorizonEstimator.swift */,
+				C72000000000000000000002 /* HumanRollProjection.swift */,
+				A20000000000000000000005 /* RotationCrop.swift */,
+				A20000000000000000000006 /* CameraRenderView.swift */,
+				A20000000000000000000007 /* CameraViewController.swift */,
+				A20000000000000000000008 /* Assets.xcassets */,
+				AB0000000000000000000001 /* pose-template-01.jpg */,
+				AB0000000000000000000002 /* pose-template-02.jpg */,
+				AB0000000000000000000003 /* pose-template-03.jpg */,
+				AB0000000000000000000004 /* pose-template-04.jpg */,
+				AB0000000000000000000005 /* pose-template-05.jpg */,
+				AB0000000000000000000006 /* pose-template-06.jpg */,
+				AB0000000000000000000007 /* table-template-01.jpg */,
+				AB0000000000000000000008 /* table-template-02.jpg */,
+				AB0000000000000000000009 /* table-template-03.jpg */,
+				AB000000000000000000000A /* table-template-04.jpg */,
+				AB000000000000000000000B /* table-template-05.jpg */,
+				AB000000000000000000000C /* table-template-06.jpg */,
+				F40000000000000000000002 /* tutorial-reference-picker.jpg */,
+				F40000000000000000000004 /* tutorial-align-frame.jpg */,
+				F40000000000000000000005 /* tutorial-adjust-angle.jpg */,
+				F40000000000000000000006 /* tutorial-step1-blank.jpg */,
+				F40000000000000000000007 /* tutorial-step1-reference.jpg */,
+				F40000000000000000000008 /* tutorial-align-frame-interactive.png */,
+				F40000000000000000000009 /* tutorial-adjust-angle-down.png */,
+				F4000000000000000000000A /* tutorial-step5-comparison.jpg */,
+				A2000000000000000000000A /* Info.plist */,
+				B20000000000000000000005 /* Firstgram.entitlements */,
+			);
+			path = FirstgramIOS;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* FirstgramIOSTests */ = {
+			isa = PBXGroup;
+			children = (
+				FE0200000000000000000004 /* OfficialTemplateTests.swift */,
+				A2000000000000000000000B /* RotationMathTests.swift */,
+				F92000000000000000000002 /* BehaviorAnalyticsTests.swift */,
+				D20000000000000000000005 /* RevenueCatSessionTests.swift */,
+				DA0000000000000000000002 /* AppAttestRecoveryTests.swift */,
+				F40000000000000000000003 /* CameraTutorialTests.swift */,
+			);
+			path = FirstgramIOSTests;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* Firstgram.app */,
+				A2000000000000000000000D /* FirstgramIOSTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A60000000000000000000001 /* Firstgram */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000002 /* Build configuration list for PBXNativeTarget "Firstgram" */;
+			buildPhases = (
+				AC0000000000000000000001 /* Verify App Store Release Source */,
+				A50000000000000000000001 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A50000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Firstgram;
+			packageProductDependencies = (
+				D40000000000000000000001 /* RevenueCat */,
+                F93000000000000000000004,
+				E40000000000000000000001 /* Supabase */,
+			);
+			productName = Firstgram;
+			productReference = A2000000000000000000000C /* Firstgram.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A60000000000000000000002 /* FirstgramIOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000003 /* Build configuration list for PBXNativeTarget "FirstgramIOSTests" */;
+			buildPhases = (
+				A50000000000000000000003 /* Sources */,
+				A30000000000000000000002 /* Frameworks */,
+				A50000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A90000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = FirstgramIOSTests;
+			productName = FirstgramIOSTests;
+			productReference = A2000000000000000000000D /* FirstgramIOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A70000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					A60000000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+						SystemCapabilities = {
+							com.apple.InAppPurchase = {
+								enabled = 1;
+							};
+						};
+					};
+					A60000000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = A60000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject "FirstgramIOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hant",
+				Base,
+			);
+			mainGroup = A40000000000000000000001;
+			packageReferences = (
+                F93000000000000000000005,
+				D30000000000000000000001 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+				E30000000000000000000001 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			productRefGroup = A40000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A60000000000000000000001 /* Firstgram */,
+				A60000000000000000000002 /* FirstgramIOSTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A50000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000008 /* Assets.xcassets in Resources */,
+				F10000000000000000000001 /* PrivacyInfo.xcprivacy in Resources */,
+				F10000000000000000000002 /* TourismAttractions.json in Resources */,
+				AA0000000000000000000001 /* pose-template-01.jpg in Resources */,
+				AA0000000000000000000002 /* pose-template-02.jpg in Resources */,
+				AA0000000000000000000003 /* pose-template-03.jpg in Resources */,
+				AA0000000000000000000004 /* pose-template-04.jpg in Resources */,
+				AA0000000000000000000005 /* pose-template-05.jpg in Resources */,
+				AA0000000000000000000006 /* pose-template-06.jpg in Resources */,
+				AA0000000000000000000007 /* table-template-01.jpg in Resources */,
+				AA0000000000000000000008 /* table-template-02.jpg in Resources */,
+				AA0000000000000000000009 /* table-template-03.jpg in Resources */,
+				AA000000000000000000000A /* table-template-04.jpg in Resources */,
+				AA000000000000000000000B /* table-template-05.jpg in Resources */,
+				AA000000000000000000000C /* table-template-06.jpg in Resources */,
+				D10000000000000000000006 /* Localizable.xcstrings in Resources */,
+				D10000000000000000000007 /* InfoPlist.strings in Resources */,
+				F30000000000000000000002 /* tutorial-reference-picker.jpg in Resources */,
+				F30000000000000000000004 /* tutorial-align-frame.jpg in Resources */,
+				F30000000000000000000005 /* tutorial-adjust-angle.jpg in Resources */,
+				F30000000000000000000006 /* tutorial-step1-blank.jpg in Resources */,
+				F30000000000000000000007 /* tutorial-step1-reference.jpg in Resources */,
+				F30000000000000000000008 /* tutorial-align-frame-interactive.png in Resources */,
+				F30000000000000000000009 /* tutorial-adjust-angle-down.png in Resources */,
+				F3000000000000000000000A /* tutorial-step5-comparison.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A50000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		AC0000000000000000000001 /* Verify App Store Release Source */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Verify App Store Release Source";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"$CONFIGURATION\" = \"Release\" ]; then\n  \"$SRCROOT/scripts/assert-appstore-source.sh\"\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A50000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE0100000000000000000001 /* OfficialTemplateModels.swift in Sources */,
+				FE0100000000000000000002 /* OfficialTemplateStore.swift in Sources */,
+				FE0100000000000000000003 /* OfficialTemplateInstallation.swift in Sources */,
+				A10000000000000000000001 /* FirstgramApp.swift in Sources */,
+				F30000000000000000000001 /* CameraTutorial.swift in Sources */,
+				FA1000000000000000000001 /* AppTheme.swift in Sources */,
+				A1000000000000000000000C /* ReferenceStore.swift in Sources */,
+				A1000000000000000000000D /* ReferencePickerViewController.swift in Sources */,
+				A10000000000000000000002 /* Pose.swift in Sources */,
+				A10000000000000000000003 /* HumanDetector.swift in Sources */,
+				A10000000000000000000014 /* ReferenceShapeGuide.swift in Sources */,
+				A10000000000000000000016 /* PhotoFraming.swift in Sources */,
+				A10000000000000000000017 /* InstagramEmbedReference.swift in Sources */,
+				C10000000000000000000001 /* SocialModels.swift in Sources */,
+				F91000000000000000000001 /* BehaviorAnalytics.swift in Sources */,
+                F93000000000000000000001,
+                F91000000000000000000003 /* ForegroundTimeline.swift in Sources */,
+				C10000000000000000000002 /* SocialStore.swift in Sources */,
+				C10000000000000000000003 /* SocialViews.swift in Sources */,
+				C10000000000000000000004 /* SupabaseSocialRepository.swift in Sources */,
+				C10000000000000000000005 /* AppAttestCoordinator.swift in Sources */,
+				CE0000000000000000000001 /* CommerceModels.swift in Sources */,
+				CE0000000000000000000002 /* FCoinStore.swift in Sources */,
+				CE0000000000000000000003 /* StoreView.swift in Sources */,
+				CE0000000000000000000004 /* KitComposerView.swift in Sources */,
+				CE0000000000000000000006 /* CreatorEarningsView.swift in Sources */,
+				CE0000000000000000000007 /* KitReferenceSwitcherView.swift in Sources */,
+				D10000000000000000000001 /* RevenueCatSession.swift in Sources */,
+				A10000000000000000000004 /* PoseAlignment.swift in Sources */,
+				C71000000000000000000001 /* ReferenceHorizonEstimator.swift in Sources */,
+				C71000000000000000000002 /* HumanRollProjection.swift in Sources */,
+				A10000000000000000000005 /* RotationCrop.swift in Sources */,
+				A10000000000000000000006 /* CameraRenderView.swift in Sources */,
+				A10000000000000000000007 /* CameraViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A50000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE0100000000000000000004 /* OfficialTemplateTests.swift in Sources */,
+				A1000000000000000000000A /* RotationMathTests.swift in Sources */,
+				F91000000000000000000002 /* BehaviorAnalyticsTests.swift in Sources */,
+				D10000000000000000000005 /* RevenueCatSessionTests.swift in Sources */,
+				DA0000000000000000000001 /* AppAttestRecoveryTests.swift in Sources */,
+				F30000000000000000000003 /* CameraTutorialTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A90000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A60000000000000000000001 /* Firstgram */;
+			targetProxy = A90000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D2000000000000000000000A /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D20000000000000000000008 /* en */,
+				D20000000000000000000009 /* zh-Hant */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		B10000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B10000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B10000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D20000000000000000000004 /* Config.xcconfig */;
+			buildSettings = {
+				APP_ATTEST_ENVIRONMENT = development;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FirstgramIOS/Firstgram.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 26;
+				DEVELOPMENT_TEAM = DH3753R9J7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FirstgramIOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = I;
+				MARKETING_VERSION = 1.0.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.firstgram.snap.dev;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPABASE_PUBLISHABLE_KEY = "$(SUPABASE_PUBLISHABLE_KEY)";
+				SUPABASE_URL = "$(SUPABASE_URL)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B10000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D20000000000000000000004 /* Config.xcconfig */;
+			buildSettings = {
+				APP_ATTEST_ENVIRONMENT = production;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FirstgramIOS/Firstgram.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 26;
+				FIRSTGRAM_ANALYTICS_COLLECTION_REVIEWED = YES;
+				FIRSTGRAM_ANALYTICS_RETENTION_POLICY = posthog_provider_managed;
+				DEVELOPMENT_TEAM = DH3753R9J7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FirstgramIOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = I;
+				MARKETING_VERSION = 1.0.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.firstgram.snap;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "0a13862f-7921-4e37-ab29-8b4cb97b1d85";
+				REVENUECAT_PUBLIC_SDK_KEY = "$(REVENUECAT_RELEASE_PUBLIC_SDK_KEY)";
+				SUPABASE_PUBLISHABLE_KEY = "$(SUPABASE_RELEASE_PUBLISHABLE_KEY)";
+				SUPABASE_URL = "$(SUPABASE_RELEASE_URL)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B10000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DH3753R9J7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.firstgram.snap.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Firstgram.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Firstgram";
+			};
+			name = Debug;
+		};
+		B10000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DH3753R9J7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.firstgram.snap.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Firstgram.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Firstgram";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject "FirstgramIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10000000000000000000001 /* Debug */,
+				B10000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000002 /* Build configuration list for PBXNativeTarget "Firstgram" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10000000000000000000003 /* Debug */,
+				B10000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000003 /* Build configuration list for PBXNativeTarget "FirstgramIOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10000000000000000000005 /* Debug */,
+				B10000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+        F93000000000000000000005 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/PostHog/posthog-ios.git"; requirement = {kind = exactVersion; version = 3.59.0; }; };
+		D30000000000000000000001 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+		E30000000000000000000001 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 2.54.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+        F93000000000000000000004 = {isa = XCSwiftPackageProductDependency; package = F93000000000000000000005; productName = PostHog; };
+		D40000000000000000000001 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D30000000000000000000001 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		E40000000000000000000001 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E30000000000000000000001 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A70000000000000000000001 /* Project object */;
+}

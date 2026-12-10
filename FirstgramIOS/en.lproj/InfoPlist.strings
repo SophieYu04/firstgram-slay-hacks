@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Firstgram uses the camera to align the subject with a reference photo.";
+"NSLocationWhenInUseUsageDescription" = "Firstgram uses your location to suggest where a photo was taken and show nearby photo spots and Creator Kits.";
+"NSPhotoLibraryAddUsageDescription" = "Firstgram saves the photos you take to your photo library.";
+"NSPhotoLibraryUsageDescription" = "Firstgram reads the capture location of photos you choose and checks whether Firstgram photos still exist in your photo library.";

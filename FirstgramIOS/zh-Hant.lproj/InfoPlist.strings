@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Firstgram 使用相機，協助你將拍攝主體與參考照片對齊。";
+"NSLocationWhenInUseUsageDescription" = "Firstgram 會使用你的位置，自動建議照片拍攝地點，並顯示附近的拍照景點與 Creator Kits。";
+"NSPhotoLibraryAddUsageDescription" = "Firstgram 會將你拍攝的照片儲存到「照片」圖庫。";
+"NSPhotoLibraryUsageDescription" = "Firstgram 會讀取你所選照片的拍攝地點，並檢查 Firstgram 照片是否仍存在於「照片」圖庫。";

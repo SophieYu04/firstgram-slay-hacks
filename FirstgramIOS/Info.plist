@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key><string>Firstgram</string>
+    <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key><string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+    <key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+    <key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>ITSAppUsesNonExemptEncryption</key><false/>
+    <key>POSTHOG_PROJECT_TOKEN</key><string>$(POSTHOG_PROJECT_TOKEN)</string>
+    <key>POSTHOG_HOST</key><string>$(POSTHOG_HOST)</string>
+    <key>FIRSTGRAM_ANALYTICS_PROVIDER</key><string>$(FIRSTGRAM_ANALYTICS_PROVIDER)</string>
+    <key>FIRSTGRAM_ANALYTICS_TEST_COLLECTION</key><string>$(FIRSTGRAM_ANALYTICS_TEST_COLLECTION)</string>
+    <key>FIRSTGRAM_ANALYTICS_COLLECTION_REVIEWED</key><string>$(FIRSTGRAM_ANALYTICS_COLLECTION_REVIEWED)</string>
+    <key>SUPABASE_URL</key><string>$(SUPABASE_URL)</string>
+    <key>SUPABASE_PUBLISHABLE_KEY</key><string>$(SUPABASE_PUBLISHABLE_KEY)</string>
+    <key>REVENUECAT_PUBLIC_SDK_KEY</key><string>$(REVENUECAT_PUBLIC_SDK_KEY)</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLSchemes</key>
+            <array><string>firstgram</string></array>
+        </dict>
+    </array>
+    <key>UIBackgroundModes</key><array><string>remote-notification</string></array>
+    <key>LSRequiresIPhoneOS</key><true/>
+    <key>NSCameraUsageDescription</key><string>Firstgram uses the camera to align the person with a reference photo.</string>
+    <key>NSLocationWhenInUseUsageDescription</key><string>Firstgram uses your location to suggest where a photo was taken and show nearby photo spots and Creator Kits.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key><string>Firstgram saves the photos you take to your photo library.</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Firstgram reads the capture location of photos you choose and checks whether Firstgram photos still exist in your photo library.</string>
+    <key>UIApplicationSceneManifest</key>
+    <dict><key>UIApplicationSupportsMultipleScenes</key><false/></dict>
+    <key>UILaunchScreen</key><dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array><string>UIInterfaceOrientationPortrait</string></array>
+</dict>
+</plist>

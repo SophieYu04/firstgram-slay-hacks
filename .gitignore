@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Build products
+build/
+DerivedData/
+*.ipa
+*.xcarchive
+
+# Swift Package Manager
+.build/
+FirstgramIOS/Secrets.xcconfig
+FirstgramIOS/RevenueCatTest.xcconfig
+FirstgramIOS/FirstgramIOS.xcodeproj/
+.supabase/
+supabase/.temp/
+supabase/.branches/
+
+# Unrelated nested tooling checkout
+agency-agents/
+
+# Fastlane output
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
