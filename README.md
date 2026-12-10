@@ -38,6 +38,10 @@ The feed is a place to discover photo and pose ideas from other people. Location
 
 The camera guidance runs on the iPhone. Its live camera frames are not uploaded for this feature.
 
+## Try the released app
+
+[Firstgram on the App Store](https://apps.apple.com/app/id6797576033) is the easiest way to try the complete iPhone experience. The public source snapshot below lets you inspect and run the camera experience separately.
+
 ## Run the camera experience
 
 You need macOS with Xcode and an iPhone running iOS 17 or later. A physical iPhone is needed to try the camera and capture flow.
